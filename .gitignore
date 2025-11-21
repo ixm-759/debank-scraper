@@ -1,0 +1,31 @@
+# Archivos de entorno
+.env
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Logs y bases de datos locales
+*.log
+*.sqlite3
+
+# Archivos de Docker
+*.tar
+docker-compose.override.yml
+
+# Archivos generados por el sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de dependencias
+*.lock
+
+# Archivos de Selenium y WebDriver
+*.log
+chromedriver.log
+
+# Configuración local y archivos temporales
+*.swp
+*.swo
